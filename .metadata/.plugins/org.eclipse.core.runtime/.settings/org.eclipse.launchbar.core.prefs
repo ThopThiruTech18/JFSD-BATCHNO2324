@@ -1,0 +1,14 @@
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/arch=x86_64
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/name=Local
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/os=win32
+configDescList=org.eclipse.launchbar.core.descriptorType.default\:Example01,org.eclipse.launchbar.core.descriptorType.default\:Example06,org.eclipse.launchbar.core.descriptorType.default\:Example02,org.eclipse.launchbar.core.descriptorType.default\:Example03,org.eclipse.launchbar.core.descriptorType.default\:Example04,org.eclipse.launchbar.core.descriptorType.default\:Example05,org.eclipse.launchbar.core.descriptorType.default\:Example07,org.eclipse.launchbar.core.descriptorType.default\:Example08
+eclipse.preferences.version=1
+org.eclipse.launchbar.core.descriptorType.default\:Example01/activeLaunchMode=debug
+org.eclipse.launchbar.core.descriptorType.default\:Example01/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:Local
+org.eclipse.launchbar.core.descriptorType.default\:Example02/activeLaunchMode=run
+org.eclipse.launchbar.core.descriptorType.default\:Example03/activeLaunchMode=run
+org.eclipse.launchbar.core.descriptorType.default\:Example04/activeLaunchMode=debug
+org.eclipse.launchbar.core.descriptorType.default\:Example05/activeLaunchMode=run
+org.eclipse.launchbar.core.descriptorType.default\:Example06/activeLaunchMode=debug
+org.eclipse.launchbar.core.descriptorType.default\:Example07/activeLaunchMode=run
+org.eclipse.launchbar.core.descriptorType.default\:Example08/activeLaunchMode=run

@@ -1,0 +1,30 @@
+package in.thiru.arrays;
+
+public class Example02 {
+
+	int a;
+	byte b;
+	short c;
+	long l;
+
+	double d;
+	float f;
+	String s;
+	boolean bl;
+	char ch;
+
+	public static void main(String[] args) {
+
+		System.out.println(a);
+		System.out.println(b);
+		System.out.println(c);
+		System.out.println(l);
+		System.out.println(d);
+		System.out.println(f);
+		System.out.println(s);
+		System.out.println(bl);
+		System.out.println(ch);
+
+	}
+
+}

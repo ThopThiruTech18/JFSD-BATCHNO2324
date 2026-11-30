@@ -1,0 +1,15 @@
+package in.thiru.arrays;
+
+public class Example08 {
+
+	
+	//Get the maximum element/value from the array
+	public static void main(String[] args) {
+
+		
+		int[] numbers = {12,20,15,60,11,2 };
+		
+
+	}
+
+}

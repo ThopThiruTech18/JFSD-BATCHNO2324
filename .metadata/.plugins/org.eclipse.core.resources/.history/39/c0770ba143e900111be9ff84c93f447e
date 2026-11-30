@@ -1,0 +1,31 @@
+package in.thiru.arrays;
+
+import java.util.Arrays;
+
+public class Example06 {
+	
+	public static void main(String[] args) {
+		
+		int[] numbers= {10,20,30,40};
+		
+		for (int number : numbers) {
+			System.out.println(number);
+			
+		}
+		               
+		
+
+		
+	
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	}
+
+}

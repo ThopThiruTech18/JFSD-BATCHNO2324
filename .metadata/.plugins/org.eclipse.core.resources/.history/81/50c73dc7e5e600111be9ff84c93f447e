@@ -1,0 +1,10 @@
+package in.thiru.arrays;
+
+public class Example01 {
+	
+	public static void main(String[] args)
+	{
+		
+	}
+
+}

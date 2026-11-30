@@ -1,0 +1,31 @@
+package in.thiru.arrays;
+
+public class Example01 {
+	
+	public static void main(String[] args)
+	{
+		
+		int emp1=20000;
+		int emp2=10000;
+		int emp3=30000;
+		int emp4=20000;
+		int emp5=40000;
+		int emp6=30000;
+		int emp7=50000;
+		
+		
+		
+		int emp1000=60000;
+		
+		
+		int[] salaries= {20000,10000,30000,20000,40000,30000,50000};
+		
+		
+		
+		
+		
+	
+		
+	}
+
+}
