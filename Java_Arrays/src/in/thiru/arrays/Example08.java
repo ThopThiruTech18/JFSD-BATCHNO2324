@@ -16,7 +16,7 @@ public class Example08 {
 
 		for (int number : numbers) {
 
-			if (maxValue > number) {   //12 < 12  X,  12 < 20,20 < 15,20 < 60,60 < 11 X,60 < 2 X
+			if (maxValue < number) {   //12 < 12  X,  12 < 20,20 < 15,20 < 60,60 < 11 X,60 < 2 X
 				maxValue = number;
 			}
 
