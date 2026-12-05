@@ -9,7 +9,7 @@ public class Example11 {
 
 		int[] array = { 5, 1, 4, 7, 10, 1, 4 };
 
-		for (int i = 0; i <= array.length - 1; i++) {
+		for (int i = 0; i <= array.length - 1; i++) {  //0 < 6,1 < 6, 2<=6
 
 			System.out.println(array[i]);
 
