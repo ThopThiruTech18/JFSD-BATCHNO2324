@@ -14,6 +14,7 @@ public class MyFirstJDBCClass {
 		String USER_NAME = "root";
 		String PASSWORD = "123456";
 		String DRIVER = "com.mysql.cj.jdbc.Driver";
+		String QUERY="select * from books";
 
 //		1) Load the Driver class/Register the driver
 		Class.forName(DRIVER);
@@ -25,7 +26,7 @@ public class MyFirstJDBCClass {
 //		3) Create Statement / PreparedStatement / Callable Statement
 		Statement createStatement = connection.createStatement();
 //		4) Execute Query(SELECT)/ Execute Update(CREATE/UPDATE/DELETE)
-		ResultSet result = createStatement.executeQuery("select * from books");
+		ResultSet result = createStatement.executeQuery(QUERY);
 //		5) Process the Result
 
 		while (result.next()) {

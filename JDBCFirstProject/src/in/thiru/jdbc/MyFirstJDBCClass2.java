@@ -25,7 +25,7 @@ public class MyFirstJDBCClass2 {
 //		3) Create Statement / PreparedStatement / Callable Statement
 		Statement createStatement = connection.createStatement();
 //		4) Execute Query(SELECT)/ Execute Update(CREATE/UPDATE/DELETE)
-		 int count = createStatement.executeUpdate("INSERT INTO BOOKS  VALUES (26, 'mongodb', 550)");
+		 int count = createStatement.executeUpdate("INSERT INTO BOOKS  VALUES (27, 'GenAI', 550)");
 //		5) Process the Result
 
 		System.out.println("no of rows effected"+count);
