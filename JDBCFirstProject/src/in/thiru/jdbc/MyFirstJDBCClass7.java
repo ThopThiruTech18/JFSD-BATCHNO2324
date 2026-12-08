@@ -16,7 +16,7 @@ public class MyFirstJDBCClass7 {
 		String PASSWORD = "123456";
 		String DRIVER = "com.mysql.cj.jdbc.Driver";
 
-		String username = "admin";
+		String username = "admin1";
 		String password =  "admin123";
 
 //		String QUERY="DELETE FROM BOOKS WHERE BOOK_ID IN( 21,22,23,24,25,26)";
