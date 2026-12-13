@@ -12,7 +12,7 @@ public class Example27 {
 		
 		for (int i : a) {  //1,2,3,4,5,8,10,30
 			
-			if(i %2==0)
+			if(i %2==0) //1==0,0==0
 			{
 				evenCount++; //5
 			}

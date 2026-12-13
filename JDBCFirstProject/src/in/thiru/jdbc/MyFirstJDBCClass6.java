@@ -43,6 +43,7 @@ public class MyFirstJDBCClass6 {
 //		6) Close the Connection
 
 		connection.close();
+		createStatement.close();
 
 	}
 
