@@ -7,5 +7,7 @@
 		</attributes>
 	</classpathentry>
 	<classpathentry kind="lib" path="F:/Downloads/mysql-connector-j-26.10.0 (1).jar"/>
+	<classpathentry kind="lib" path="F:/Downloads/HikariCP-5.1.0.jar"/>
+	<classpathentry kind="lib" path="F:/Downloads/slf4j-api-2.0.13.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>

@@ -33,9 +33,7 @@ public class MyFirstJDBCClass22Tx {
 		System.out.println("Record inserted into the employee table");
 		
 		
-		String name=null;
-		name.toLowerCase();
-
+	
 		// Setting the data for the Dept table
 		pstmt1 = connection.prepareStatement(ADD_QUERY);
 		pstmt1.setString(1, "Hyd");

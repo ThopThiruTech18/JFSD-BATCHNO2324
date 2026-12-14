@@ -13,10 +13,10 @@ public class Example02 {
 		String name3="   ";
 		
 		
-		System.out.println(name.length());
-		System.out.println(name1.isEmpty());
-		System.out.println(name2.isBlank());
-		System.out.println(name3.isBlank());
+		System.out.println(name.length());  //5
+		System.out.println(name1.isEmpty());//true
+		System.out.println(name2.isBlank());//true
+		System.out.println(name3.isBlank());//true
 		
 	}
 

@@ -7,7 +7,7 @@ public class Example01 {
 		
 //		1)LITERAL APPROCH
 //	--------------
-		String name="Thirumalesh@6543";
+		String name="56";
 		String shortName="Thiru";
 		String numbers="9078665";
 		String spclChars="!@#$%^&*()";
